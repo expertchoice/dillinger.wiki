@@ -16,7 +16,8 @@ Mark the known **bad** changeset.
 
 Now mark the *good* changeset and watch what happens:
 
->D:\HgComparion>hg bisect -U -g a84116fb0fde
+>D:\HgComparion>hg bisect -U -g a84116fb0fde  
+
 >Testing changeset 27767:b7037d490f7a (971 changesets remaining, ~9 tests)
 
 Bisect is telling you to test `b7037d490f7a`.  So run this on CCI and make a build with this changeset and test it.  It was a "good" test so marked it as such. 
